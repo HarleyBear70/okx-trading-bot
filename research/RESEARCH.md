@@ -58,3 +58,6 @@ How new trading ideas get tested before any bot trades them. Claude runs it; Jef
 | 2026-11-21 | 52-week-high nearness breakout (close within 5% of 252-day high, above SMA200, exit -15% from high), crypto long | George & Hwang 2004, therighttrader | Candidate: both halves +, PF 6.1/2.7 at 0.35%; probably overlaps G/Donchian, untested - F49.md |
 | 2026-11-21 | EUR/GBP cross reversion (z-score 60d of GBPUSD/EURUSD, +-2), closes only | pairs-trading write-ups | Near miss: PF 1.26/1.32, first half under 1.3 - F49.md |
 | 2026-11-21 | 2-year value reversion (z 1.5) EUR/USD, GBP/USD, closes only | PPP / ECB WP 682 | Fail: few trades, PF 0.8-1.3 - F49.md |
+| 2026-11-28 | RSI14 restart (cross up 50 after <40, above SMA200) crypto long | common TradingView/Freqtrade momentum-restart idea | Fail: never-seen coins 0/5 up in 2nd half, PF 0.40 - F50.md |
+| 2026-11-28 | GBP/USD vs EUR/USD ratio momentum (60d z 1.5), closes only | cross-currency momentum | Fail: PF 0.65/0.28 - F50.md |
+| 2026-11-28 | Calm-regime RSI(2) 5/95 (ATR below 1y median) EUR/USD, GBP/USD, closes only | Connors-style + vol gate | Fail: PF 0.79-0.92 - F50.md |

@@ -1,0 +1,14 @@
+R fee 0.35% seen   1st half: avg   +2.7% worst dd   0.9% avg PF 10.05 trades   28 coins+ 5/6
+R fee 0.35% seen   2nd half: avg   +2.4% worst dd   1.9% avg PF 1.92 trades   75 coins+ 3/6
+R fee 0.35% unseen 1st half: avg   +0.7% worst dd   0.7% avg PF 2.67 trades   11 coins+ 2/5
+R fee 0.35% unseen 2nd half: avg   -1.0% worst dd   2.4% avg PF 0.40 trades   42 coins+ 0/5
+R fee 0.02% seen   1st half: avg   +2.8% worst dd   0.8% avg PF 11.68 trades   28 coins+ 5/6
+R fee 0.02% seen   2nd half: avg   +2.7% worst dd   1.6% avg PF 2.14 trades   75 coins+ 3/6
+R fee 0.02% unseen 1st half: avg   +0.7% worst dd   0.7% avg PF 2.71 trades   11 coins+ 2/5
+R fee 0.02% unseen 2nd half: avg   -0.8% worst dd   2.2% avg PF 0.45 trades   42 coins+ 0/5
+P ratio momentum 2012-18 ret   -1.6% dd  1.6% PF 0.65 trades 12
+P ratio momentum 2019-now ret   -3.1% dd  3.2% PF 0.28 trades 10
+Q calm RSI2 EURUSD 2012-18 ret   -2.2% dd  5.8% PF 0.85 trades 82
+Q calm RSI2 EURUSD 2019-now ret   -1.9% dd  3.9% PF 0.87 trades 89
+Q calm RSI2 GBPUSD 2012-18 ret   -3.2% dd  3.9% PF 0.79 trades 84
+Q calm RSI2 GBPUSD 2019-now ret   -1.0% dd  3.8% PF 0.92 trades 79
