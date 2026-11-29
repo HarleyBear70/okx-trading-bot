@@ -1,10 +1,10 @@
-NEWS LEVEL: GREEN - nothing new or unusual found; extreme fear continues, quiet weekend (checked 2026-11-28 7:35 PM ET)
+NEWS LEVEL: GREEN - nothing new or unusual found; extreme fear continues, quiet weekend (checked 2026-11-29 7:35 AM ET)
 Careful until: n/a
 
 ## What happened
-- BTC about $59,374, ETH about $1,647, SOL about $70.5, XRP about $0.94 (our own edge_brief data). No 5%+ crash found.
+- BTC about $59,085, ETH about $1,638, SOL about $70.5, XRP about $0.93 (our own edge_brief data). No 5%+ crash found.
 - Fear & Greed is 11 (extreme fear); 10-13 all week.
-- No news dated Nov 28 found about OKX, Binance.US, Coinbase, Kraken, Bybit or OANDA trouble, or a USDT/USDC depeg (search coverage thin; unconfirmed).
+- No news dated Nov 28-29 found about OKX, Binance.US, Coinbase, Kraken, Bybit or OANDA trouble, or a USDT/USDC depeg (search coverage thin; unconfirmed).
 - Background only: Bitget hack (~$387M, Sept) [The Block](https://www.theblock.co/newsletters/the-daily/2026-09-26-bitget-387-5-million-security-breach-and-more-416930); Binance hack (late Oct) [The Block](https://www.theblock.co/newsletters/the-daily/2026-10-30-binance-hack-polymarket-more-crypto-news-432181).
 - Forex data unavailable this run (network block).
 
