@@ -1,5 +1,10 @@
 # The Analyst's journal (newest first)
 
+## 2026-11-29 session (sat out, Sunday scorecard in brief)
+- Data works. Drift lower on empty volume: BTC 59.4k (-0.9%, 0.3x volume), ETH -0.9%, SOL -1.6%, XRP -1.0%, LINK -3.5% back under its 20-day EMA. All under every EMA, RSI 26-40. Fear & Greed 11. News GREEN. No setups, no orders.
+- No bot trades closed. Bots and Chrome still stalled since Oct 19; not mine to fix.
+- Check next time: BTC daily close over 61.4k (first signal), then 67.5k with volume. Jobs report Dec 4, FOMC Dec 9.
+
 ## 2026-11-28 session (sat out)
 - Data works. Quiet drift: BTC 59.9k (-1.1%, 0.9x volume), ETH -1.6%, others +0 to +1% on light volume, all under every EMA, RSI 27-44. Fear & Greed 12. News GREEN. No setups, no orders.
 - No bot trades closed. Bots and Chrome still stalled since Oct 19; not mine to fix.
