@@ -1,19 +1,20 @@
-NEWS LEVEL: GREEN - nothing new or unusual found; still extreme fear but a small bounce (checked 2026-11-29 7:35 PM ET)
+NEWS LEVEL: GREEN - no exchange, stablecoin or regulatory shock found; market still in extreme fear after a rough November (checked 2026-11-30 7:35 AM ET)
 Careful until: n/a
 
 ## What happened
-- BTC about $60,009, ETH about $1,656, SOL about $71.4, XRP about $0.94 (our own edge_brief data). Small bounce, no 5%+ crash found.
-- Fear & Greed is 19 (extreme fear), up from 11 yesterday.
-- No news dated Nov 29 found about OKX, Binance.US, Coinbase, Kraken, Bybit or OANDA trouble, or a USDT/USDC depeg (search coverage thin; unconfirmed).
-- Background only: Binance hack (late Oct) [The Block](https://www.theblock.co/newsletters/the-daily/2026-10-30-binance-hack-polymarket-more-crypto-news-432181); Bitget hack (~$387M, Sept) [The Block](https://www.theblock.co/newsletters/the-daily/2026-09-26-bitget-387-5-million-security-breach-and-more-416930).
-- Forex data unavailable this run (network block).
+- BTC about $59,000-$60,600, down roughly 23% in November (high ~$80,500, low ~$55,700); 24h range about $58,200-$61,000, so no 5%+ crash today. [CoinGecko](https://www.coingecko.com/en/coins/bitcoin), [Coinglass](https://www.coinglass.com/currencies/BTC)
+- Fear & Greed is in extreme fear (10-19 depending on source). [Coinglass](https://www.coinglass.com/currencies/BTC)
+- Record ETF outflows are cited as a reason for the November slide (commentary, unconfirmed by wire services). [CoinGecko](https://www.coingecko.com/en/coins/bitcoin)
+- No hack, outage, withdrawal halt or stablecoin depeg found for OKX, Binance.US, Coinbase, Kraken, Bybit, OANDA, USDT or USDC (search found nothing; not a guarantee).
+- Forex data was unavailable to our tools this run (blocked), so no EUR/GBP/dollar read.
 
 ## Coming up (next 7 days, ET)
-- Tue Dec 1, 10:00 AM: JOLTS job openings - medium (from earlier BLS schedule; not re-confirmed).
-- Fri Dec 4, 8:30 AM: US jobs report (NFP) - high (from earlier BLS schedule; not re-confirmed, BLS and Fed sites are blocked in this session).
-- Mid-Dec: FOMC and US CPI (dates unconfirmed).
-- ECB and Bank of England dates not confirmed; check before trading EUR/GBP.
+- Tue Dec 1, 10:00 AM: JOLTS job openings - medium. [fedratecalc](https://fedratecalc.com/us-economic-calendar/december-2026/)
+- Fri Dec 4 (expected, unconfirmed): November jobs report (NFP) - high. Check BLS.
+- Dec 8-9: FOMC meeting, decision/press conference Dec 9 - high. [Federal Reserve](https://www.federalreserve.gov/newsevents/2026-december.htm)
+- ECB / Bank of England December dates: could not confirm; check their sites.
 
 ## What it means for us
-Green, but a fearful market: sudden moves are possible, so keep sizes normal-to-small.
-Nothing new wrong at OKX or Binance.US that we can see. Jeff decides on any freezing.
+Normal trading, but the market is weak and fearful, so expect jumpy moves.
+Trend Rider-style buys are already skipped at fear 25 or below.
+Next likely YELLOW window: around the jobs report and the Dec 9 FOMC.
