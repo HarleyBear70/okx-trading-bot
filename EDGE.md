@@ -1,12 +1,12 @@
-# Edge brief (2026-12-01 12:32 UTC)
+# Edge brief (2026-12-02 00:32 UTC)
 
 ## Today in plain English
-- News level: GREEN. No new hacks, outages or stablecoin trouble found; forex data unavailable this run.
-- Mood: Fear & Greed is 12 (extreme fear), so Trend Rider keeps skipping new buys.
-- Closest to a setup: BTC is up on both daily and 4-hour charts at $61,219, just under liquidity at $61,631, with its must-hold at $55,134. SOL and LINK are up on 4-hour but down on daily, sitting right at their upper levels (SOL $73.62 vs $73.93; LINK $9.27 vs $9.28).
-- Leave alone: ETH, XRP and BNB are down on both charts, well below their must-hold levels.
-- Whales: the Hyperliquid check returned no detail this run.
-- EUR/USD and GBP/USD: no data this run, so no lean or RSI(2) setup.
+- News level: GREEN. No new hacks, outages or stablecoin problems found; fear is extreme (12).
+- Closest to a setup: BTC is the only coin trending up on both daily and 4-hour charts; it sits at 59,690 with 55,134 as the must-hold level and 60,999 the next level above. SOL's 4-hour is up (must-hold 69.12) but its daily is down.
+- Leave alone: ETH, XRP, BNB are down on both charts. LINK is squeezing (a breakout is building) but trending down.
+- Whales: the Hyperliquid check gave no readable data this run.
+- Forex: data unavailable this run, so no lean on EUR/USD or GBP/USD and no RSI(2) setups.
+- Next big events: jobs report likely Fri Dec 4 (unconfirmed), FOMC decision Dec 9, 2 PM ET.
 
 Everything that gives an edge, in one place. Public data only. Read top to bottom.
 
@@ -14,16 +14,16 @@ Everything that gives an edge, in one place. Public data only. Read top to botto
 
 | Coin | Daily | 4-hour | Must hold (4H) | Next liquidity above | below |
 |---|---|---|---|---|---|
-| BTC 61,219.3 | UP, pulling back / loading orders | UP, expanding | 55,134 | 61,630.6 | 58,787.9 |
-| ETH 1,709.25 | DOWN, pulling back / loading orders | DOWN, pulling back / loading orders | 1,817.49 | 1,730 | 1,633.79 |
-| SOL 73.62 | DOWN, pulling back / loading orders | UP, pulling back / loading orders | 69.12 | 73.93 | 72.22 |
-| XRP 0.9564 | DOWN, pulling back / loading orders | DOWN, pulling back / loading orders | 0.9872 | 0.9872 | 0.9457 |
-| BNB 564.87 | DOWN, pulling back / loading orders | DOWN, pulling back / loading orders | 599.48 | 568.36 | 542.93 |
-| LINK 9.272 | DOWN, pulling back / loading orders | UP, pulling back / loading orders | 8.963 | 9.282 | 9.009 |
+| BTC 59,690.4 | UP, pulling back / loading orders | UP, pulling back / loading orders | 55,134 | 60,999.2 | 58,787.9 |
+| ETH 1,663.36 | DOWN, pulling back / loading orders | DOWN, pulling back / loading orders | 1,817.49 | 1,730 | 1,633.79 |
+| SOL 72.48 | DOWN, pulling back / loading orders | UP, pulling back / loading orders | 69.12 | 72.88 | 72.22 |
+| XRP 0.9474 | DOWN, pulling back / loading orders | DOWN, pulling back / loading orders | 0.9872 | 0.9556 | 0.9457 |
+| BNB 566.01 | DOWN, pulling back / loading orders | DOWN, pulling back / loading orders | 599.48 | 568.36 | 565.84 |
+| LINK 8.912 | DOWN, sideways, squeezing (a breakout is building) | DOWN, expanding | 9.719 | 9.282 | 8.888 |
 
 ## 2. Market mood
 
-Fear & Greed: **12 (extreme fear)**; last 7 days: 13, 11, 12, 10, 11, 19, 12.
+Fear & Greed: **12 (extreme fear)**; last 7 days: 11, 12, 10, 11, 19, 12, 12.
 Trend Rider skips new buys at 25 or below.
 
 ## 3. Whale check (Hyperliquid)
