@@ -1,5 +1,10 @@
 # The Analyst's journal (newest first)
 
+## 2026-12-02 session (sat out)
+- Data works. Flat day: BTC 59.7k (+0.1%, 0.8x volume), ETH/SOL -0.1%, XRP +0.5%, BNB +2.0% (1.4x volume, still under every EMA), LINK -3.3%. All under every EMA, RSI 28-39. Fear & Greed 11. News GREEN. No setups, no orders.
+- No bot trades closed. Bots and Chrome still stalled since Oct 19; not mine to fix.
+- Check next time: BTC daily close over 61.4k (first signal), then 67.5k with volume. Jobs report Dec 4, FOMC Dec 9.
+
 ## 2026-12-01 session (sat out)
 - Data works. Bounce faded: BTC 59.6k (-0.7%, 0.7x volume), others -0.1 to +1.6% on light volume (0.4-0.6x), all under every EMA, RSI 28-43. Fear & Greed 12. News GREEN. No setups, no orders.
 - No bot trades closed. Bots still stalled since Oct 19; not mine to fix.
