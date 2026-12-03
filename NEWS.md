@@ -1,20 +1,20 @@
-NEWS LEVEL: GREEN - no new exchange, stablecoin or regulatory shock found; market still in extreme fear (checked 2026-12-02 7:35 PM ET)
-Careful until: n/a
+NEWS LEVEL: RED - BTC crashed 10%+ in a day (about -13%) on quantum-encryption fears; $1.8B liquidated (checked 2026-12-03 7:45 AM ET)
+Careful until: Fri Dec 4, 2026 12:30 PM ET (after the jobs report settles), or until Jeff says the market has settled
 
 ## What happened
-- BTC about $58,900 (down about 2% since this morning), ETH about $1,647, SOL about $70.6. No 5%+ crash. [Edge brief](EDGE.md)
-- Fear & Greed is 13 (extreme fear), the last 7 days were 10 to 19. [alternative.me](https://alternative.me/crypto/fear-and-greed-index/)
-- Background, not new: the Oct 30 Binance (global) hack, reported at about $6.3B, withdrawals were paused. Nothing found on Binance.US. [Boston Globe](https://www.bostonglobe.com/2026/10/30/business/binance-suspends-withdrawals-after-crypto-hackers-steal-63-billion/)
-- Late November: Upbit (South Korea) lost about $36.8M in a Solana-network hack and says it will cover it. Not one of our exchanges. [Search report](https://www.insurancejournal.com/news/international/2026/09/25/886838.htm) (secondary source, partly unconfirmed)
-- No new hack, outage or halt found at OKX, Binance.US, Coinbase, Kraken, Bybit or OANDA, and no USDT/USDC depeg (search coverage is thin, not a guarantee).
-- Forex data unavailable to our tools again, so no EUR/GBP/dollar read.
+- BTC fell about 13% in 24 hours to roughly $52,000 (low about $50,900 on Binance.US), the lowest since Sept 2024. ETH down about 10% to about $1,510, XRP also down about 10%. [CoinDesk live](https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto)
+- Trigger reported: big tech / NSA urging a switch to post-quantum encryption. One report says no public evidence Bitcoin's signatures have actually been broken. [Yahoo Finance](https://finance.yahoo.com/markets/crypto/articles/bitcoin-plunges-double-digits-big-101222622.html)
+- Liquidations reported around $1.8B (estimates vary $0.6B-$1.8B). [Yahoo Finance](https://finance.yahoo.com/markets/crypto/articles/bitcoin-crashes-below-54k-two-113408571.html)
+- Stablecoins holding: USDT about $0.998, USDC about $0.999 (CoinGecko). No peg problem.
+- No new hack, outage or halt found at OKX or Binance.US (search coverage is thin, not a guarantee). Binance.US prices are updating normally.
+- Fear and Greed is 13 (extreme fear). Forex data unavailable to our tools.
 
 ## Coming up (next 7 days, ET)
-- Fri Dec 4 (expected, unconfirmed): November jobs report (NFP), 8:30 AM - high. Check BLS.
-- Wed Dec 9: FOMC decision 2:00 PM (meeting Dec 8-9, from the Fed calendar in the last check) - high.
+- Fri Dec 4, 8:30 AM: November jobs report (NFP) - high. [BLS](https://www.bls.gov/schedule/2026/12_sched_list.htm)
+- Wed Dec 9, 2:00 PM: FOMC decision (date from earlier check, unconfirmed this run) - high.
 - ECB / Bank of England December dates and CPI dates: could not confirm; check their sites.
 
 ## What it means for us
-Normal trading, but the market is weak and fearful, so expect jumpy moves.
-Trend Rider-style buys are skipped at fear 25 or below.
-Next likely YELLOW windows: around the jobs report and the Dec 9 FOMC.
+No new trades until the crash settles. Crashes this size often bounce or fall further, so avoid catching knives.
+Bots and Claudes already open: check their stops. Jeff decides whether to freeze anything; nothing has been frozen.
+The jobs report tomorrow keeps things jumpy.
