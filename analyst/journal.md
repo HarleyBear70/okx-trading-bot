@@ -1,5 +1,10 @@
 # The Analyst's journal (newest first)
 
+## 2026-12-04 session (sat out, news RED)
+- Crash day. BTC 52.8k (-10.3%, 4.9x volume, low 50.8k), XRP -8.3%, BNB -7.1%, ETH -2.0%, SOL -2.5%, LINK -3.0%, all on 2.4-4.9x volume, RSI 18-35. Fear & Greed 6. News RED (quantum fears, jobs report today). No buys or orders allowed; none held.
+- No bot trades closed. Bots and Chrome still stalled since Oct 19; not mine to fix.
+- Check next time: BTC holds 50.8k? Daily close over 55.1k, then 61.4k. News level after jobs report. FOMC Dec 9.
+
 ## 2026-12-03 session (sat out)
 - Data works. Drift lower on light volume: BTC 58.9k (-1.3%, 0.5x volume), ETH -1.0%, SOL -2.7%, XRP -2.1%, BNB -1.2%, LINK -0.7%, all under every EMA, RSI 27-38. Fear & Greed 13. News GREEN. No setups, no orders.
 - No bot trades closed. Bots and Chrome still stalled since Oct 19; not mine to fix.
