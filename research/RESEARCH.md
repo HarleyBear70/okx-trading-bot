@@ -61,3 +61,5 @@ How new trading ideas get tested before any bot trades them. Claude runs it; Jef
 | 2026-11-28 | RSI14 restart (cross up 50 after <40, above SMA200) crypto long | common TradingView/Freqtrade momentum-restart idea | Fail: never-seen coins 0/5 up in 2nd half, PF 0.40 - F50.md |
 | 2026-11-28 | GBP/USD vs EUR/USD ratio momentum (60d z 1.5), closes only | cross-currency momentum | Fail: PF 0.65/0.28 - F50.md |
 | 2026-11-28 | Calm-regime RSI(2) 5/95 (ATR below 1y median) EUR/USD, GBP/USD, closes only | Connors-style + vol gate | Fail: PF 0.79-0.92 - F50.md |
+| 2026-12-05 | 28-day momentum (return >10%, above SMA200, exit 28d return <0) crypto long | Liu & Tsyvinski 2021, arXiv 2602.11708 | Passes alone (both halves +, PF 3.7+, never-seen coins +) but 71% of entries overlap Donchian - F51.md |
+| 2026-12-05 | Weekly reversal (weekly z beyond 1.5, hold 1 week) EUR/USD, GBP/USD both ways, closes only | short-term reversal papers | Fail: PF 0.44-1.03 - F51.md |
