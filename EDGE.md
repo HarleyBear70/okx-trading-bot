@@ -1,13 +1,12 @@
-# Edge brief (2026-12-05 00:32 UTC)
+# Edge brief (2026-12-05 12:32 UTC)
 
 ## Today in plain English
-- News level: RED. BTC is about $45,500, down ~11% since this morning. No new trades until it settles.
-- Crypto: every coin (BTC, ETH, SOL, XRP, BNB, LINK) is in a daily and 4-hour downtrend. None is near a setup; all are far below their must-hold levels (BTC 61,500, ETH 1,726). Leave them alone.
-- Mood: Fear & Greed is 9 (extreme fear), so Trend Rider skips buys.
-- Whales: Hyperliquid whale data came back empty this run.
-- Forex: EUR/USD and GBP/USD data unavailable this run, so no lean and no RSI(2) setup.
-- Heads up: B3 ETH paper trade stop ($2,216) is far above the price; BTC Protected Hold stop shows $857.60 (looks like a typo).
-
+- News level: RED. BTC hit about $42,000 overnight (lowest since Feb 2024), about $3.9B liquidated. No new trades until it settles.
+- Crypto: every coin is in a daily and 4-hour downtrend, far below its must-hold level (BTC 61,500, ETH 1,726). No coin is near a setup or breakout. Leave all of them alone.
+- Fear & Greed is 9 (extreme fear); the bot rule skips new buys at 25 or below.
+- Whales (Hyperliquid): no data this run.
+- Forex EUR/USD and GBP/USD: data unavailable this run, so no lean and no RSI(2) setup.
+- Open paper trades sit far from their entries; the BTC Protected Hold stop (857.597) looks like a typo. Nothing has been frozen.
 
 Everything that gives an edge, in one place. Public data only. Read top to bottom.
 
@@ -15,12 +14,12 @@ Everything that gives an edge, in one place. Public data only. Read top to botto
 
 | Coin | Daily | 4-hour | Must hold (4H) | Next liquidity above | below |
 |---|---|---|---|---|---|
-| BTC 45,492.2 | DOWN, expanding | DOWN, expanding | 61,500 | 60,999.2 | - |
-| ETH 1,415.04 | DOWN, expanding | DOWN, expanding | 1,726.28 | 1,726.28 | - |
-| SOL 57.6 | DOWN, expanding | DOWN, expanding | 74.25 | 71.12 | - |
-| XRP 0.7355 | DOWN, expanding | DOWN, expanding | 0.9642 | 0.9389 | - |
-| BNB 430.66 | DOWN, expanding | DOWN, expanding | 574.54 | 562.58 | - |
-| LINK 7.569 | DOWN, expanding | DOWN, expanding | 9.458 | 9.282 | - |
+| BTC 43,469.2 | DOWN, expanding | DOWN, expanding | 61,500 | 60,999.2 | - |
+| ETH 1,378.75 | DOWN, expanding | DOWN, expanding | 1,726.28 | 1,726.28 | - |
+| SOL 56.44 | DOWN, expanding | DOWN, pulling back / loading orders | 74.25 | 71.12 | - |
+| XRP 0.7357 | DOWN, expanding | DOWN, pulling back / loading orders | 0.9642 | 0.9389 | - |
+| BNB 432.25 | DOWN, expanding | DOWN, pulling back / loading orders | 574.54 | 562.58 | - |
+| LINK 7.403 | DOWN, expanding | DOWN, pulling back / loading orders | 9.458 | 9.282 | - |
 
 ## 2. Market mood
 
