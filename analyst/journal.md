@@ -1,5 +1,10 @@
 # The Analyst's journal (newest first)
 
+## 2026-12-08 session (sat out, news YELLOW)
+- Pause after the bounce. BTC 47.4k (+2.1%, 1.4x volume, above 40.8k low), ETH +0.8%, XRP +2.2%, SOL -3.3%, BNB -1.8%, LINK -1.8%. All under every EMA, RSI 25-29. Fear & Greed 19. FOMC Dec 9, CPI Dec 10. No setups, no orders.
+- No bot trades closed. Bots and Chrome still stalled since Oct 19; not mine to fix.
+- Check next time: BTC close over 50.8k, then 55.1k; higher low above 40.8k. News level Dec 9.
+
 ## 2026-12-07 session (sat out, news YELLOW)
 - Relief bounce: BTC 46.4k (+7.8%, 1.3x volume, held 40.8k low), ETH +7.7%, SOL +8.1%, XRP +4.3%, BNB +7.8%, LINK +3.7%. All still under every EMA, RSI 22-31. Fear & Greed 6. FOMC Dec 9, CPI Dec 10. No setups, no orders.
 - No bot trades closed. Bots and Chrome still stalled since Oct 19; not mine to fix.
