@@ -1,5 +1,10 @@
 # The Analyst's journal (newest first)
 
+## 2026-12-09 session (sat out, news YELLOW)
+- Quiet wait before FOMC (today 2 PM ET). BTC 47.3k (-0.2%, 0.7x volume), ETH -0.9%, SOL +0.9%, XRP +0.2%, BNB -0.8%, LINK -1.9%. All under every EMA, RSI 25-30. Fear & Greed 12. No setups, no orders.
+- No bot trades closed. Bots and Chrome still stalled; not mine to fix.
+- Check next time: BTC close over 50.8k, then 55.1k; higher low above 40.8k. CPI Dec 10.
+
 ## 2026-12-08 session (sat out, news YELLOW)
 - Pause after the bounce. BTC 47.4k (+2.1%, 1.4x volume, above 40.8k low), ETH +0.8%, XRP +2.2%, SOL -3.3%, BNB -1.8%, LINK -1.8%. All under every EMA, RSI 25-29. Fear & Greed 19. FOMC Dec 9, CPI Dec 10. No setups, no orders.
 - No bot trades closed. Bots and Chrome still stalled since Oct 19; not mine to fix.
