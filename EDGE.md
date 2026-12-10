@@ -1,13 +1,12 @@
-# Edge brief (2026-12-10 00:32 UTC)
+# Edge brief (2026-12-10 12:32 UTC)
 
 ## Today in plain English
-- News level: YELLOW. The Fed hiked rates today and US CPI comes out tomorrow 8:30 AM ET, so no new trades about 4:30 AM to 12:30 PM ET.
-- Crypto: every coin (BTC, ETH, SOL, XRP, BNB, LINK) is in a daily and 4-hour downtrend, below its must-hold level. None has a breakout setup.
-- Closest to a level: BNB (457.97 vs must-hold 468.75) and ETH (1,510 vs liquidity at 1,518). Leave the rest alone.
-- Mood: Fear & Greed is 5 (extreme fear), so Trend Rider skips new buys.
-- Whales: Hyperliquid data was unavailable tonight.
-- Forex: EUR/USD and GBP/USD data unavailable tonight, so no dollar lean or RSI(2) setup.
-
+- News level: YELLOW. US CPI at 8:30 AM ET today; no new trades until about 12:30 PM ET. No hacks or depegs found.
+- Crypto: all six coins (BTC, ETH, SOL, XRP, BNB, LINK) are in a daily and 4-hour downtrend, far below their must-hold levels. None is near a setup. Closest to a level: BNB (447 vs liquidity at 467 above, 444 below) and XRP (0.804 vs 0.816 above, 0.780 below). Leave the rest alone.
+- Mood: Fear & Greed is 5 (extreme fear) for days running; Trend Rider skips buys at 25 or below.
+- Whales: Hyperliquid data unavailable this run.
+- Forex: EUR/USD and GBP/USD data unavailable this run, so no dollar lean or RSI(2) setup to report.
+- Open: two paper bots hold trades; both Claudes have no waiting orders. BTC Protected Hold stop (857.6 vs entry 85,759.7) looks like a typo.
 
 Everything that gives an edge, in one place. Public data only. Read top to bottom.
 
@@ -15,12 +14,12 @@ Everything that gives an edge, in one place. Public data only. Read top to botto
 
 | Coin | Daily | 4-hour | Must hold (4H) | Next liquidity above | below |
 |---|---|---|---|---|---|
-| BTC 50,435.5 | DOWN, pulling back / loading orders | DOWN, pulling back / loading orders | 61,500 | 60,999.2 | 46,201.3 |
-| ETH 1,510.23 | DOWN, pulling back / loading orders | DOWN, pulling back / loading orders | 1,726.28 | 1,518.46 | 1,479.07 |
-| SOL 62.36 | DOWN, pulling back / loading orders | DOWN, pulling back / loading orders | 74.25 | 63 | 62.31 |
-| XRP 0.8152 | DOWN, pulling back / loading orders | DOWN, pulling back / loading orders | 0.9642 | 0.8161 | 0.7802 |
-| BNB 457.97 | DOWN, pulling back / loading orders | DOWN, pulling back / loading orders | 468.75 | 468.75 | 444.15 |
-| LINK 7.559 | DOWN, pulling back / loading orders | DOWN, pulling back / loading orders | 9.458 | 7.589 | 7.109 |
+| BTC 48,243.3 | DOWN, pulling back / loading orders | DOWN, pulling back / loading orders | 61,500 | 48,764 | 46,201.3 |
+| ETH 1,472.83 | DOWN, pulling back / loading orders | DOWN, pulling back / loading orders | 1,726.28 | 1,518.46 | 1,402.5 |
+| SOL 59.99 | DOWN, pulling back / loading orders | DOWN, pulling back / loading orders | 74.25 | 63 | 58.59 |
+| XRP 0.8037 | DOWN, pulling back / loading orders | DOWN, pulling back / loading orders | 0.9642 | 0.8161 | 0.7802 |
+| BNB 447.32 | DOWN, pulling back / loading orders | DOWN, pulling back / loading orders | 468.75 | 466.97 | 444.15 |
+| LINK 7.365 | DOWN, pulling back / loading orders | DOWN, pulling back / loading orders | 9.458 | 7.589 | 7.109 |
 
 ## 2. Market mood
 
