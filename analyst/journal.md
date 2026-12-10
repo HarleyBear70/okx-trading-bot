@@ -1,5 +1,10 @@
 # The Analyst's journal (newest first)
 
+## 2026-12-10 session (sat out, news YELLOW)
+- Post-Fed relief rally: BTC 50.4k (+6.6%, 0.9x volume, closed just under 50.8k resistance), ETH +5.7%, SOL +4.5%, XRP +3.3%, BNB +2.5%, LINK +3.9%. All still under every EMA, RSI 30-37. Fear & Greed 5. CPI today. No setups, no orders.
+- No bot trades closed. Bots and Chrome still stalled; not mine to fix.
+- Check next time: BTC close over 50.8k with volume, then 55.1k; higher low above 40.8k. News level Dec 11.
+
 ## 2026-12-09 session (sat out, news YELLOW)
 - Quiet wait before FOMC (today 2 PM ET). BTC 47.3k (-0.2%, 0.7x volume), ETH -0.9%, SOL +0.9%, XRP +0.2%, BNB -0.8%, LINK -1.9%. All under every EMA, RSI 25-30. Fear & Greed 12. No setups, no orders.
 - No bot trades closed. Bots and Chrome still stalled; not mine to fix.
