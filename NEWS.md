@@ -1,20 +1,21 @@
-NEWS LEVEL: YELLOW - US CPI at 8:30 AM ET today after yesterday's Fed hike; BTC slipped to about $48,200; fear at record-low 5 (checked 2026-12-10 7:35 AM ET)
-Careful until: Thu Dec 10, 12:30 PM ET (4 hours after CPI); no new trades from 4:30 AM ET
+NEWS LEVEL: YELLOW - markets jumpy after Fed hike and CPI; BTC about $46,900, down roughly 6% in 24h; fear at record-low 5 (checked 2026-12-10 7:35 PM ET)
+Careful until: Fri Dec 11, 8:00 AM ET (no scheduled high-impact event in the next 24h; caution is for the jumpy market)
 
 ## What happened
-- Fed raised rates 25 basis points on Dec 9 (as expected) and signaled more may come. BTC whipsawed around $50,000 and is now about $48,200 (our data, down roughly 4% since last night). Not a 10% crash. [CoinDesk](https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike)
-- No new exchange hack, outage, withdrawal halt or stablecoin depeg found for OKX, Binance.US, Coinbase, Kraken or OANDA in this run. Search coverage is thin, so "nothing found", not "confirmed fine" (unconfirmed).
-- Still developing: a USD1 stablecoin depeg drew calls (Dec 4) for US regulators to investigate; status since then unconfirmed. USDT/USDC not reported off peg. [CoinStats roundup](https://coinstats.app/news/ab916833cdab7064046efb1c1194b767b8e0ec11e5f9a4b6fb7946dc72d4d01b_Crypto-Crash-Quantum-Fears-USD1-Probe--Binance-Hack-Recovery-News/)
-- Background: BTC closed Dec 4 at about $45,316, its first close below realized price since Jan 2023; ETH fell about 19% in a day on Dec 5 (same source). Binance recovery of hack funds began Dec 2.
-- Fear & Greed is 5 (extreme fear), same as the last few days (our data).
-- Forex and whale data feeds are blocked in this environment, so no EUR/USD, GBP/USD or Hyperliquid read.
+- US November CPI came out in line: prices -0.1% on the month, 3.7% yearly; core +0.2% on the month, 2.9% yearly. After the Fed's 25 bp hike on Dec 9 (4.00-4.25%, two more hikes projected for 2027), BTC fell below $48,000 and later about $47,000; S&P 500 fell as much as 1.8%. Not a 10% crash. [CNBC](https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html), [Cointelegraph](https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets), [CoinDesk](https://www.coindesk.com/markets/2026/12/10/u-s-cpi-fell-in-november-but-core-inflation-pressures-remained-well-above-fed-s-2-target)
+- Our data: BTC 46,920, ETH 1,449, SOL 57.98, XRP 0.78, BNB 440.7, LINK 7.18. Every coin is in a downtrend on both the daily and 4-hour charts.
+- Fear & Greed is 5 (extreme fear), same as the last 3 days.
+- No new hack, outage, withdrawal halt or stablecoin depeg found for OKX, Binance.US, Coinbase, Kraken or OANDA. Search coverage is thin, so "nothing found", not "confirmed fine" (unconfirmed). Last Binance (global) withdrawal glitch was Dec 1 (about 72 minutes, fixed). [CoinCentral](https://coincentral.com/binances-72-minute-withdrawal-outage-tests-the-trust-it-spent-a-month-rebuilding/)
+- Earlier this month: USD1 stablecoin depeg drew calls for a US probe; current status unconfirmed. USDT/USDC not reported off peg.
+- Forex and whale data feeds are blocked in this environment: no EUR/USD, GBP/USD or Hyperliquid read.
 
 ## Coming up (next 7 days, ET)
-- Thu Dec 10, 8:30 AM: US CPI (November) - high. [BLS](https://www.bls.gov/schedule/news_release/cpi.htm)
 - Sun Dec 14: CFTC comment deadline on retail crypto - medium (from earlier report).
-- Thu Dec 17: ECB decision - high (listed on ECB 2026 calendar); Bank of England date not confirmed, check bankofengland.co.uk.
+- Thu Dec 17: Bank of England decision (7:00 AM ET) and ECB decision (8:15 AM ET) - high for EUR/GBP. [Calendar](https://thriveinmarkets.com/calendar/2026-12-14/)
+- Fri Dec 18: monthly crypto options expiry - medium.
+- UK/Eurozone CPI dates: unconfirmed.
 
 ## What it means for us
-Level stays YELLOW: CPI lands in about an hour on top of a rate hike, and every coin we watch is in a downtrend.
-No new trades until about 12:30 PM ET today. Nothing has been frozen.
-Still worth a look: the BTC Protected Hold paper trade shows stop 857.6 vs entry 85,759.7 (likely a typo).
+YELLOW because the market is jumpy and sentiment is at a record low, not because of an event in the next day. Normal trading with extra care; the big ECB/BoE day is Dec 17.
+Nothing has been frozen.
+Still worth a look: the BTC Protected Hold paper trade shows stop 857.597 vs entry 85,759.7 (likely a typo).
