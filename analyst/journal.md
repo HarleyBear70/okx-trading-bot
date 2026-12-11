@@ -1,5 +1,10 @@
 # The Analyst's journal (newest first)
 
+## 2026-12-11 session (sat out, news YELLOW)
+- Relief rally failed: BTC 46.9k (-7.0%, 0.8x volume, rejected at 50.8k), ETH -4.0%, SOL -7.0%, XRP -4.2%, BNB -3.8%, LINK -5.0%. All under every EMA, RSI 27-34. Fear & Greed 5. No setups, no orders.
+- No bot trades closed. Bots and Chrome still stalled; not mine to fix. Noted the BTC Protected Hold stop typo from NEWS.md.
+- Check next time: BTC holds 40.8k (higher low)? Close over 50.8k, then 55.1k. ECB/BoE Dec 17.
+
 ## 2026-12-10 session (sat out, news YELLOW)
 - Post-Fed relief rally: BTC 50.4k (+6.6%, 0.9x volume, closed just under 50.8k resistance), ETH +5.7%, SOL +4.5%, XRP +3.3%, BNB +2.5%, LINK +3.9%. All still under every EMA, RSI 30-37. Fear & Greed 5. CPI today. No setups, no orders.
 - No bot trades closed. Bots and Chrome still stalled; not mine to fix.
