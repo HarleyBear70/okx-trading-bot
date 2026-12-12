@@ -1,0 +1,21 @@
+K fee 0.35% seen   1st half: avg   +4.8% worst dd   1.6% avg PF 5.76 trades   39 coins+ 5/6
+K fee 0.35% seen   2nd half: avg   +5.2% worst dd   1.9% avg PF 3.04 trades   88 coins+ 6/6
+K fee 0.35% unseen 1st half: avg   +4.4% worst dd   2.0% avg PF 8.77 trades   23 coins+ 2/5
+K fee 0.35% unseen 2nd half: avg   +3.3% worst dd   2.4% avg PF 2.73 trades   54 coins+ 4/5
+K fee 0.02% seen   1st half: avg   +4.9% worst dd   1.5% avg PF 5.93 trades   39 coins+ 5/6
+K fee 0.02% seen   2nd half: avg   +5.6% worst dd   1.7% avg PF 3.41 trades   88 coins+ 6/6
+K fee 0.02% unseen 1st half: avg   +4.5% worst dd   1.9% avg PF 9.13 trades   23 coins+ 2/5
+K fee 0.02% unseen 2nd half: avg   +3.6% worst dd   2.2% avg PF 2.99 trades   54 coins+ 4/5
+F fee 0.35% seen   1st half: avg   +1.8% worst dd   1.6% avg PF 1.60 trades  301 coins+ 5/6
+F fee 0.35% seen   2nd half: avg   -0.2% worst dd   4.6% avg PF 1.00 trades  666 coins+ 5/6
+F fee 0.35% unseen 1st half: avg   +1.0% worst dd   1.5% avg PF 0.82 trades  193 coins+ 3/5
+F fee 0.35% unseen 2nd half: avg   -0.5% worst dd   3.7% avg PF 0.96 trades  378 coins+ 2/5
+F fee 0.02% seen   1st half: avg   +2.7% worst dd   1.5% avg PF 1.98 trades  301 coins+ 5/6
+F fee 0.02% seen   2nd half: avg   +2.6% worst dd   2.4% avg PF 1.40 trades  666 coins+ 6/6
+F fee 0.02% unseen 1st half: avg   +1.6% worst dd   1.4% avg PF 0.98 trades  193 coins+ 3/5
+F fee 0.02% unseen 2nd half: avg   +0.8% worst dd   2.3% avg PF 1.20 trades  378 coins+ 2/5
+T Thu-Fri long EURUSD 2012-18 ret   -6.9% dd  8.9% PF 0.80 trades 340
+T Thu-Fri long EURUSD 2019-now ret   -5.1% dd  7.1% PF 0.85 trades 390
+T Thu-Fri long GBPUSD 2012-18 ret  -15.1% dd 16.4% PF 0.61 trades 340
+T Thu-Fri long GBPUSD 2019-now ret   -8.7% dd 10.7% PF 0.78 trades 390
+K overlap with Donchian-20: 256 of 261 entries
