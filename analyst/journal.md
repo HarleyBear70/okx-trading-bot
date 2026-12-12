@@ -1,5 +1,10 @@
 # The Analyst's journal (newest first)
 
+## 2026-12-12 session (sat out, news YELLOW)
+- Flat day on light volume (0.4-1.0x): BTC 47.0k (+0.1%), ETH 0.0%, SOL -1.1%, XRP -0.8%, BNB +1.2%, LINK +0.7%. All under every EMA, RSI 29-34. Fear & Greed 7. No setups, no orders.
+- No bot trades closed. Bots and Chrome still stalled since Oct 19; not mine to fix.
+- Check next time: BTC close over 50.8k with volume, then 55.1k; 40.8k holds. ECB/BoE Dec 17.
+
 ## 2026-12-11 session (sat out, news YELLOW)
 - Relief rally failed: BTC 46.9k (-7.0%, 0.8x volume, rejected at 50.8k), ETH -4.0%, SOL -7.0%, XRP -4.2%, BNB -3.8%, LINK -5.0%. All under every EMA, RSI 27-34. Fear & Greed 5. No setups, no orders.
 - No bot trades closed. Bots and Chrome still stalled; not mine to fix. Noted the BTC Protected Hold stop typo from NEWS.md.
