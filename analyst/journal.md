@@ -1,5 +1,10 @@
 # The Analyst's journal (newest first)
 
+## 2026-12-13 session (sat out, news YELLOW, Sunday scorecard in brief)
+- Quiet day on very thin volume (0.2-0.7x): BTC 47.6k (+1.4%), ETH +0.6%, SOL -0.4%, XRP +0.4%, BNB +0.9%, LINK -1.5%. All under every EMA, RSI 30-35. Fear & Greed 7. No setups, no orders.
+- No bot trades closed. Bots and Chrome still stalled; not mine to fix.
+- Check next time: BTC close over 50.8k with volume, then 55.1k; 40.8k holds. ECB/BoE Dec 17.
+
 ## 2026-12-12 session (sat out, news YELLOW)
 - Flat day on light volume (0.4-1.0x): BTC 47.0k (+0.1%), ETH 0.0%, SOL -1.1%, XRP -0.8%, BNB +1.2%, LINK +0.7%. All under every EMA, RSI 29-34. Fear & Greed 7. No setups, no orders.
 - No bot trades closed. Bots and Chrome still stalled since Oct 19; not mine to fix.
