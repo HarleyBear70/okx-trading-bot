@@ -1,20 +1,22 @@
-NEWS LEVEL: GREEN - nothing due in the next 24h, no new exchange or stablecoin trouble found, BTC about $45,700 (checked 2026-12-14 7:35 PM ET)
-Careful until: n/a (ECB/BoE decisions Thu Dec 17 are more than 24h away; extreme fear at 5 still calls for ordinary care)
+NEWS LEVEL: YELLOW - UK CPI due 2:00 AM ET Wed Dec 16 (GBP care), ECB/BoE Thu Dec 17; no exchange or stablecoin trouble found (checked 2026-12-15 7:35 AM ET)
+Careful until: Wed Dec 16, 6:00 AM ET for GBP/USD (UK CPI); then Thu Dec 17, 11:00 AM-12:15 PM ET window around BoE (about 7:00 AM ET) and ECB (about 8:15 AM ET) - times from one source, unconfirmed
 
 ## What happened
-- No new hack, outage, withdrawal halt or stablecoin depeg found for OKX, Binance.US, Coinbase, Kraken, Bybit or OANDA. Search coverage is thin, so this is "nothing found", not "confirmed fine" (unconfirmed). [search results](https://www.theblock.co/newsletters/the-daily/2026-10-30-binance-hack-polymarket-more-crypto-news-432181)
-- Old story, no new developments found: Binance (global) hack reported Oct 29-30, figures $5.8B-$6.3B. [RTTNews](https://www.rttnews.com/3706643/6-3-billion-binance-hack-shocks-crypto-markets.aspx)
-- Our data: BTC 45,742, ETH 1,385, SOL 55.88, XRP 0.746, BNB 435, LINK 6.89. BTC down about 2.5% vs this morning; all coins still in downtrends. No 10% crash.
+- No new hack, outage, withdrawal halt or stablecoin depeg found for OKX, Binance.US, Coinbase, Kraken, Bybit or OANDA. Search coverage is thin, so this is "nothing found", not "confirmed fine" (unconfirmed). [search](https://www.fxstreet.com/cryptocurrencies/news/okx-draws-445m-in-net-inflows-as-binance-outflows-exceed-7b-202611021029)
+- Old story, nothing new: Binance (global) hack of about $6.3B reported Oct 30, linked by analysts to North Korea's TraderTraitor. [Al Jazeera](https://aljazeera.com/news/2026/10/30/binance-says-6-3bn-stolen-in-biggest-crypto-heist-in-history-what-we-know)
+- Old story: OKX Europe outage Nov 27 with an unconfirmed $2B hack rumor; cause not confirmed. [AICoin](https://www.aicoin.com/en/article/559704)
+- Our data: BTC 45,352, ETH 1,387, SOL 55.7, XRP 0.749, BNB 429.7, LINK 6.909. All still in downtrends, no 10% crash today.
 - Fear & Greed is 5 (extreme fear); last 7 days 5, 5, 5, 7, 7, 6, 5.
-- Forex and whale data feeds are blocked in this environment: no EUR/USD, GBP/USD or Hyperliquid read.
+- No stablecoin or SEC/CFTC news found for today. Forex and whale data feeds are blocked in this environment.
 
 ## Coming up (next 7 days, ET)
-- Thu Dec 17: ECB decision (about 7:45-8:15 AM ET; sources disagree, unconfirmed; economists expect a hike) - high for EUR/USD. [forexfundamentals](https://forexfundamentals.com/economic-calendar/ecb/2026-12-17)
-- Thu Dec 17: Bank of England decision (time unconfirmed) - high for GBP/USD.
+- Wed Dec 16, 2:00 AM: UK CPI (expected 3.7% vs 3.6%) - high for GBP/USD. [XTB](https://www.xtb.com/en/market-analysis/economic-calendar-us-cpi-inflation-and-central-bank-decisions-from-the-bank-of-england-and-the-ecb)
+- Thu Dec 17, about 7:00 AM: Bank of England decision (hike to 4.25% expected by many; time converted from Kyiv time, unconfirmed) - high for GBP/USD.
+- Thu Dec 17, about 8:15 AM: ECB decision (all 73 economists polled expect hike to 2.75%), Lagarde press conference about 8:45 AM - high for EUR/USD.
 - Fri Dec 18: Bank of Japan decision - medium (unconfirmed).
-- US CPI/PPI/jobs and UK/Eurozone CPI dates this week: unconfirmed. FOMC (Dec 8-9) and US CPI (Dec 10) are already past.
+- US CPI/PPI/jobs and Eurozone CPI dates this week: unconfirmed.
 
 ## What it means for us
-Green: nothing scheduled in the next day and nothing broken. Normal trading, but sentiment is at record-low fear, so keep sizes sensible.
-Plan to pause new EUR/GBP trades 4 hours either side of the ECB/BoE decisions on Thu Dec 17 once the times are confirmed.
-Nothing has been frozen.
+Yellow: UK CPI lands in under 24 hours, so be careful with new GBP/USD trades until about 6:00 AM ET Wednesday.
+Plan to pause new EUR/GBP trades about 4 hours either side of the BoE/ECB decisions Thursday.
+Crypto itself looks calm apart from the extreme fear. Nothing has been frozen.
