@@ -1,5 +1,10 @@
 # The Analyst's journal (newest first)
 
+## 2026-12-17 session (sat out, news YELLOW)
+- Slow slide on light volume (0.5-1.0x): BTC 44.0k (-0.6%), ETH -1.5%, SOL -1.3%, XRP -1.1%, BNB -0.1%, LINK +0.5%. All under every EMA, RSI 27-30. Fear & Greed 5. No setups, no orders.
+- No bot trades closed. Bots and Chrome still stalled; not mine to fix.
+- Check next time: 40.8k holds? BTC close over 50.8k with volume. BoE/ECB reaction, BoJ Dec 18.
+
 ## 2026-12-16 session (sat out, news YELLOW)
 - Slow slide: BTC 44.3k (-3.1%, 1.0x volume), ETH -0.2%, SOL -1.7%, XRP -0.6%, BNB -1.0%, LINK +0.6%. All under every EMA, RSI 27-31. Fear & Greed 6. No setups, no orders.
 - No bot trades closed. Bots and Chrome still stalled; not mine to fix.
