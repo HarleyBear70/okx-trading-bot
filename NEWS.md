@@ -1,19 +1,19 @@
-NEWS LEVEL: YELLOW - BoE and ECB decisions Thu Dec 17 (within ~12h, EUR/GBP care); no exchange or stablecoin trouble found (checked 2026-12-16 7:35 PM ET)
-Careful until: Thu Dec 17, about 11:00 AM-12:15 PM ET (4 hours after BoE about 7:00 AM ET and ECB about 8:15 AM ET; times unconfirmed). No new GBP/USD or EUR/USD trades from about 3:00 AM ET Thu.
+NEWS LEVEL: YELLOW - Bank of England surprise hold today, ECB decision still to come (checked 2026-12-17 7:35 AM ET)
+Careful until: Thu Dec 17, about 12:15 PM ET (4 hours after the ECB, about 8:15 AM ET; time unconfirmed). No new GBP/USD or EUR/USD trades until then.
 
 ## What happened
-- No new hack, outage, withdrawal halt or stablecoin depeg found for OKX, Binance.US, Coinbase, Kraken, Bybit or OANDA in the last 12 hours. Search coverage is thin, so this is "nothing found", not "confirmed fine" (unconfirmed). [The Block](https://www.theblock.co/newsletters/the-daily/2026-10-30-binance-hack-polymarket-more-crypto-news-432181)
-- Old story, nothing new: Binance (global) hack from late October (loss estimates up to about $5.8B, final figure unconfirmed). [BleepingComputer](https://bleepingcomputer.com/news/security/binance-probes-potential-58-billion-crypto-theft-hack)
-- Our data: BTC 44,040, ETH 1,361, SOL 54.22, XRP 0.7336, BNB 430.5, LINK 6.96. All in downtrends; no 10% crash today.
+- Bank of England held its rate at 4% in a 5-4 vote. Markets had expected a hike, so GBP/USD may be jumpy. Four members wanted a rise to 4.25%. [Unusual Whales](https://unusualwhales.com/news/bank-of-england-holds-bank-rate-split-vote-2026-12-17), [MoneyWeek](https://moneyweek.com/economy/news/live/bank-of-england-interest-rates)
+- No new hack, outage, withdrawal halt or stablecoin depeg found for OKX, Binance.US, Coinbase, Kraken, Bybit or OANDA. Search coverage is thin, so this is "nothing found", not "confirmed fine" (unconfirmed).
+- Old story, nothing new: Binance (global) hack from late October. [Morningstar](https://www.morningstar.com/news/dow-jones/2026102920750/cryptocurrencies-slide-as-news-of-major-hack-spooks-markets)
+- Our data: BTC 45,760, ETH 1,435, SOL 57.06, XRP 0.768, BNB 436.8, LINK 7.45. Small bounce; no 10% crash.
 - Fear & Greed is 8 (extreme fear); last 7 days 5, 7, 7, 6, 5, 6, 8.
-- Search found no coverage of the Dec 17 BoE/ECB outcomes or the UK CPI result yet (unconfirmed). Forex and whale data feeds are blocked in this environment.
 
 ## Coming up (next 7 days, ET)
-- Thu Dec 17, about 7:00 AM: Bank of England decision - high for GBP/USD (time and outcome unconfirmed).
-- Thu Dec 17, about 8:15 AM: ECB decision, press conference about 8:45 AM - high for EUR/USD (unconfirmed).
+- Thu Dec 17, about 8:15 AM: ECB decision, press conference about 8:45 AM - high for EUR/USD (time and outcome unconfirmed).
 - Fri Dec 18: Bank of Japan decision - medium (unconfirmed).
-- Next FOMC Jan 26-27, 2027, so none this week. US CPI/PPI/jobs and Eurozone CPI dates: unconfirmed.
+- Thu Feb 4, 2027: next Bank of England decision. Next FOMC Jan 26-27, 2027.
+- US CPI/PPI/jobs and Eurozone CPI dates: unconfirmed.
 
 ## What it means for us
-Yellow: BoE and ECB decide Thursday morning. Plan to pause new EUR/USD and GBP/USD trades about 4 hours either side.
-Crypto is calm apart from extreme fear and a slow slide. No exchange trouble found. Nothing has been frozen.
+Yellow: the Bank of England surprised markets and the ECB decides this morning. Pause new EUR/USD and GBP/USD trades until about 12:15 PM ET.
+Crypto is in extreme fear and in downtrends, with no exchange trouble found. Nothing has been frozen.

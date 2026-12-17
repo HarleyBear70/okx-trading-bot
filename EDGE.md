@@ -1,11 +1,12 @@
-# Edge brief (2026-12-17 00:32 UTC)
+# Edge brief (2026-12-17 12:32 UTC)
 
 ## Today in plain English
-- News level: YELLOW. Bank of England and ECB decide Thursday morning (ET); pause new EUR/USD and GBP/USD trades around them.
-- Crypto: every coin is in a daily and 4-hour downtrend. Closest to a must-hold break: ETH (1,360.59 vs 1,351.37 below), XRP (0.7336 vs 0.732) and BTC (44,040 vs 43,678). The rest are not near a setup; leave them alone.
-- Fear & Greed is 8 (extreme fear); Trend Rider skips new buys at 25 or below.
-- Whales: unavailable (feed blocked).
-- EUR/USD and GBP/USD: dollar lean and RSI(2) data unavailable this run, so no lean and no setup to report.
+- News level: YELLOW. Bank of England held at 4% in a surprise 5-4 vote and the ECB decides this morning. Pause new EUR/USD and GBP/USD trades until about 12:15 PM ET.
+- Crypto: all six coins are in a daily downtrend. Closest to a setup: LINK, whose 4-hour chart is UP (must hold 6.712, next level above 7.589). The others (BTC, ETH, SOL, XRP, BNB) are pulling back inside downtrends, so leave them alone.
+- Mood: Fear & Greed is 8 (extreme fear), so Trend Rider skips new buys.
+- Whales: Hyperliquid data was unavailable this run.
+- Forex: dollar lean and RSI(2) setups were unavailable this run (data blocked), so no lean on EUR/USD or GBP/USD.
+- Open paper trades: B3 pairs ETH and BTC Protected Hold; both Claudes have no waiting orders.
 
 
 Everything that gives an edge, in one place. Public data only. Read top to bottom.
@@ -14,12 +15,12 @@ Everything that gives an edge, in one place. Public data only. Read top to botto
 
 | Coin | Daily | 4-hour | Must hold (4H) | Next liquidity above | below |
 |---|---|---|---|---|---|
-| BTC 44,040.3 | DOWN, expanding | DOWN, pulling back / loading orders | 48,747.6 | 48,747.6 | 43,678.3 |
-| ETH 1,360.59 | DOWN, expanding | DOWN, pulling back / loading orders | 1,490.27 | 1,490.27 | 1,351.37 |
-| SOL 54.22 | DOWN, expanding | DOWN, pulling back / loading orders | 58.73 | 58.73 | 51.9 |
-| XRP 0.7336 | DOWN, expanding | DOWN, pulling back / loading orders | 0.7951 | 0.7951 | 0.732 |
-| BNB 430.51 | DOWN, expanding | DOWN, pulling back / loading orders | 460.06 | 460.06 | 417.66 |
-| LINK 6.964 | DOWN, pulling back / loading orders | DOWN, pulling back / loading orders | 7.293 | 7.191 | 6.907 |
+| BTC 45,760.6 | DOWN, expanding | DOWN, pulling back / loading orders | 48,747.6 | 48,747.6 | 45,650 |
+| ETH 1,434.6 | DOWN, expanding | DOWN, pulling back / loading orders | 1,490.27 | 1,490.27 | 1,411.77 |
+| SOL 57.06 | DOWN, expanding | DOWN, pulling back / loading orders | 58.73 | 58.73 | 56.84 |
+| XRP 0.7679 | DOWN, expanding | DOWN, pulling back / loading orders | 0.7951 | 0.7951 | 0.7604 |
+| BNB 436.76 | DOWN, expanding | DOWN, pulling back / loading orders | 460.06 | 460.06 | 433.1 |
+| LINK 7.453 | DOWN, pulling back / loading orders | UP, expanding | 6.712 | 7.589 | 7.109 |
 
 ## 2. Market mood
 
