@@ -1,18 +1,17 @@
-NEWS LEVEL: GREEN - ECB and Bank of England decisions are done, no exchange trouble found (checked 2026-12-17 7:35 PM ET)
-Careful until: n/a (watch the Bank of Japan decision Fri Dec 18, unconfirmed time)
+NEWS LEVEL: GREEN - no exchange trouble or big shock found; ECB and Bank of Japan decisions are out of the way (checked 2026-12-18 7:35 AM ET)
+Careful until: n/a
 
 ## What happened
-- No new hack, outage, withdrawal halt or stablecoin depeg found for OKX, Binance.US, Coinbase, Kraken, Bybit or OANDA today. Search coverage is thin, so this is "nothing found", not "confirmed fine" (unconfirmed).
-- ECB decision was scheduled for Dec 17 (about 8:15 AM ET). I could not find the outcome (unconfirmed). [forexfundamentals](https://forexfundamentals.com/economic-calendar/ecb/2026-12-17)
-- Earlier today: Bank of England held at 4% in a 5-4 vote, a surprise for markets expecting a hike. [MoneyWeek](https://moneyweek.com/economy/news/live/bank-of-england-interest-rates)
-- Older story, nothing new: Binance (global) had a 72-minute withdrawal outage on Dec 1, after its late-October hack. [CoinCentral](https://coincentral.com/binances-72-minute-withdrawal-outage-tests-the-trust-it-spent-a-month-rebuilding/)
-- Our data: BTC 44,844, ETH 1,438, SOL 56.11, XRP 0.762, BNB 435.6, LINK 7.46. No 10% crash. Fear & Greed 8 (extreme fear).
+- No new hack, outage, withdrawal halt or stablecoin depeg found for OKX, Binance.US, Coinbase, Kraken, Bybit or OANDA. Search coverage is thin, so this means "nothing found", not "confirmed fine" (unconfirmed).
+- ECB decision was Dec 17. Previews expected a 25bp hike; I could not find the actual result or the euro's reaction (unconfirmed). [Babypips preview](https://www.babypips.com/analysis/event-guide-forex-euro-area-ecb-statement-december-2026-12-15)
+- Euro was weak going in: EUR/USD fell about 0.9% to roughly $1.07 on Dec 16 after weak euro-area activity data, with the dollar strong. [ING](https://think.ing.com/downloads/pdf/article/december-ecb-cheat-sheet-fx-concerns-re-enter-the-room)
+- Bank of Japan met Dec 17-18, decision around noon Tokyo (about 10 PM ET Dec 17). Outcome not found (unconfirmed). [forexfundamentals](https://forexfundamentals.com/economic-calendar/boj/2026-12-18)
+- Our data: BTC about 44,534, ETH 1,440, SOL 55.3, XRP 0.760, BNB 433.7, LINK 7.57. No 10% crash. Fear & Greed 10 (extreme fear).
 
 ## Coming up (next 7 days, ET)
-- Fri Dec 18: Bank of Japan decision - medium (time unconfirmed).
+- Nothing high-impact confirmed for Dec 18-25 (I could not confirm US PCE or other dates; check a calendar) - unconfirmed.
 - Fri Jan 8, 2027, 8:30 AM: US jobs report - high. [BLS](https://www.bls.gov/schedule/2027/01_sched_list.htm)
 - Wed Jan 13, 2027, 8:30 AM: US CPI - high. [BLS](https://www.bls.gov/schedule/2027/01_sched_list.htm)
-- Next FOMC about Jan 26-27, 2027 (unconfirmed). Nothing high-impact confirmed in the next 7 days.
 
 ## What it means for us
 Green: the big central-bank events are behind us and no exchange trouble was found. Trade normally.
