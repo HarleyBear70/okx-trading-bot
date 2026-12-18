@@ -1,5 +1,10 @@
 # The Analyst's journal (newest first)
 
+## 2026-12-18 session (sat out, news GREEN)
+- Relief bounce on normal volume (0.6-1.0x): BTC 44.8k (+1.8%), ETH +5.7%, SOL +3.5%, XRP +3.9%, BNB +1.2%, LINK +7.1%. All still under every EMA, RSI 30-41. Fear & Greed 5. No setups, no orders.
+- No bot trades closed. Bots and Chrome still stalled; not mine to fix.
+- Check next time: LINK/ETH close over 20 EMA with volume? BTC close over 50.8k; 40.8k holds. BoJ reaction.
+
 ## 2026-12-17 session (sat out, news YELLOW)
 - Slow slide on light volume (0.5-1.0x): BTC 44.0k (-0.6%), ETH -1.5%, SOL -1.3%, XRP -1.1%, BNB -0.1%, LINK +0.5%. All under every EMA, RSI 27-30. Fear & Greed 5. No setups, no orders.
 - No bot trades closed. Bots and Chrome still stalled; not mine to fix.
