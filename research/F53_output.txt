@@ -1,0 +1,42 @@
+/home/user/okx-trading-bot/research/f53_scout.py:31: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.fromtimestamp(timestamp, datetime.UTC).
+  print("last bar", __import__("datetime").datetime.utcfromtimestamp(data["BTC"][-1]["ts"]/1000))
+last bar 2026-10-31 00:00:00
+W fee 0.35% seen   1st half: avg   +6.2% worst dd   1.4% avg PF 12.04 trades   53 coins+ 4/6
+W fee 0.35% seen   2nd half: avg   +5.4% worst dd   5.5% avg PF 1.84 trades  272 coins+ 5/6
+W fee 0.35% unseen 1st half: avg +115.1% worst dd   2.0% avg PF 14.27 trades   42 coins+ 2/5
+W fee 0.35% unseen 2nd half: avg   +2.0% worst dd   5.6% avg PF 1.32 trades  235 coins+ 4/5
+W fee 0.02% seen   1st half: avg   +6.4% worst dd   1.2% avg PF 13.28 trades   53 coins+ 4/6
+W fee 0.02% seen   2nd half: avg   +6.7% worst dd   4.6% avg PF 2.24 trades  272 coins+ 5/6
+W fee 0.02% unseen 1st half: avg +115.9% worst dd   1.7% avg PF 15.36 trades   42 coins+ 2/5
+W fee 0.02% unseen 2nd half: avg   +3.0% worst dd   4.3% avg PF 1.52 trades  235 coins+ 4/5
+H fee 0.35% seen   1st half: avg   +2.6% worst dd   1.4% avg PF 2.32 trades  116 coins+ 5/6
+H fee 0.35% seen   2nd half: avg   +2.8% worst dd   2.5% avg PF 2.37 trades  231 coins+ 4/6
+H fee 0.35% unseen 1st half: avg   +2.3% worst dd   0.9% avg PF 2.01 trades   65 coins+ 2/5
+H fee 0.35% unseen 2nd half: avg   +0.1% worst dd   2.9% avg PF 1.07 trades  154 coins+ 3/5
+H fee 0.02% seen   1st half: avg   +3.0% worst dd   1.4% avg PF 2.68 trades  116 coins+ 5/6
+H fee 0.02% seen   2nd half: avg   +3.8% worst dd   1.4% avg PF 3.08 trades  231 coins+ 5/6
+H fee 0.02% unseen 1st half: avg   +2.5% worst dd   0.8% avg PF 2.22 trades   65 coins+ 2/5
+H fee 0.02% unseen 2nd half: avg   +0.7% worst dd   2.2% avg PF 1.26 trades  154 coins+ 3/5
+BTC overlap running W+H total 88 of 145
+ETH overlap running W+H total 174 of 292
+SOL overlap running W+H total 239 of 412
+XRP overlap running W+H total 273 of 498
+BNB overlap running W+H total 361 of 660
+LINK overlap running W+H total 406 of 754
+Traceback (most recent call last):
+  File "/home/user/okx-trading-bot/research/f53_scout.py", line 65, in <module>
+    crypto(); forex()
+              ~~~~~^^
+  File "/home/user/okx-trading-bot/research/f53_scout.py", line 62, in forex
+    d,c=f47.load(cn); sg=xsig(d,c)
+        ~~~~~~~~^^^^
+  File "/home/user/okx-trading-bot/research/f47_fx_close.py", line 11, in load
+    for r in csv.DictReader(open(FP)):
+                            ~~~~^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/fx.csv'
+X bigday fade EURUSD 2012-18 ret   -6.8% dd  7.1% PF 0.64 trades 169
+X bigday fade EURUSD 2019-now ret   -3.3% dd  4.6% PF 0.84 trades 204
+X bigday fade GBPUSD 2012-18 ret   -5.2% dd  6.1% PF 0.70 trades 188
+X bigday fade GBPUSD 2019-now ret   -0.1% dd  5.4% PF 0.99 trades 208
+W entries while Donchian-20 position open: 122 of 325
+H entries while Donchian-20 position open: 284 of 429

@@ -66,3 +66,6 @@ How new trading ideas get tested before any bot trades them. Claude runs it; Jef
 | 2026-12-12 | Keltner breakout (close > EMA20+2 ATR, above SMA200, exit below EMA20) crypto long | TradingView/vendor write-ups, arXiv 2602.11708 | Passes alone (PF 3+ both halves, never-seen +) but 98% overlap with Donchian - F52.md |
 | 2026-12-12 | Friday-to-Monday weekend hold above SMA200, crypto long | weekend/day-of-week crypto anomaly | Fail at 0.35% (2nd half PF 1.00); weak at 0.02% - F52.md |
 | 2026-12-12 | Thursday-to-Friday long EUR/USD, GBP/USD, closes only | AEA/Krohn et al intraday EUR notes, Seasonax | Fail: PF 0.61-0.85 both halves - F52.md |
+| 2026-12-19 | 10-week average timing (cross above SMA70, exit below) crypto long | Faber 2007 tactical allocation | Candidate: both halves +, PF 12/1.8 seen, 1.3 never-seen 2nd half, only 38% overlap with Donchian but many trades - F53.md |
+| 2026-12-19 | Heikin-Ashi flat-bottom run above SMA200, crypto long | TradingView/Freqtrade trend filters | Fail: never-seen coins flat 2nd half (PF 1.07), 66% overlap Donchian - F53.md |
+| 2026-12-19 | Big-day fade (move > 2x avg) EUR/USD, GBP/USD both ways, closes only | short-term reversal papers | Fail: PF 0.64-0.99 - F53.md |
