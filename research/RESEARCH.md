@@ -69,3 +69,6 @@ How new trading ideas get tested before any bot trades them. Claude runs it; Jef
 | 2026-12-19 | 10-week average timing (cross above SMA70, exit below) crypto long | Faber 2007 tactical allocation | Candidate: both halves +, PF 12/1.8 seen, 1.3 never-seen 2nd half, only 38% overlap with Donchian but many trades - F53.md |
 | 2026-12-19 | Heikin-Ashi flat-bottom run above SMA200, crypto long | TradingView/Freqtrade trend filters | Fail: never-seen coins flat 2nd half (PF 1.07), 66% overlap Donchian - F53.md |
 | 2026-12-19 | Big-day fade (move > 2x avg) EUR/USD, GBP/USD both ways, closes only | short-term reversal papers | Fail: PF 0.64-0.99 - F53.md |
+| 2026-12-26 | MACD(12,26,9) zero-line cross above SMA200, crypto long | TradingView/vendor scripts, MQL5 gold study | Weak: PF ok both halves but 2nd half +0.7%, 2/6 seen coins up, 69% overlap Donchian - F54.md |
+| 2026-12-26 | Bounce off rising SMA50 in uptrend, crypto long | Freqtrade/TradingView pullback idea | Fail: PF 0.93-0.95, never-seen 0/5 up 2nd half - F54.md |
+| 2026-12-26 | Volatility-compression breakout (10d range < 0.5x 60d avg) EUR/USD, GBP/USD both ways, closes only | Crabel NR7 / compression write-ups | Fail: EUR PF 0.87/0.79, GBP 1.97 then 0.86 - F54.md |

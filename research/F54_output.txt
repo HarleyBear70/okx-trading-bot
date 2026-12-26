@@ -1,0 +1,24 @@
+last bar 2026-12-26 00:00:00+00:00
+M fee 0.35% seen   1st half: avg   +2.2% worst dd   1.5% avg PF 2.08 trades   45 coins+ 4/6
+M fee 0.35% seen   2nd half: avg   +0.7% worst dd   2.1% avg PF 1.49 trades   96 coins+ 2/6
+M fee 0.35% unseen 1st half: avg   +3.2% worst dd   1.0% avg PF 3.54 trades   31 coins+ 3/5
+M fee 0.35% unseen 2nd half: avg   +1.3% worst dd   1.3% avg PF 2.02 trades   51 coins+ 4/5
+M fee 0.02% seen   1st half: avg   +2.3% worst dd   1.4% avg PF 2.28 trades   45 coins+ 4/6
+M fee 0.02% seen   2nd half: avg   +1.2% worst dd   1.8% avg PF 1.78 trades   96 coins+ 3/6
+M fee 0.02% unseen 1st half: avg   +3.3% worst dd   0.9% avg PF 3.96 trades   31 coins+ 3/5
+M fee 0.02% unseen 2nd half: avg   +1.6% worst dd   1.2% avg PF 2.26 trades   51 coins+ 4/5
+P fee 0.35% seen   1st half: avg   +0.5% worst dd   1.1% avg PF 0.93 trades   48 coins+ 2/6
+P fee 0.35% seen   2nd half: avg   +0.1% worst dd   2.1% avg PF 0.95 trades  109 coins+ 3/6
+P fee 0.35% unseen 1st half: avg   +0.3% worst dd   0.9% avg PF 0.98 trades   23 coins+ 2/5
+P fee 0.35% unseen 2nd half: avg   -1.0% worst dd   1.6% avg PF 0.38 trades   69 coins+ 0/5
+P fee 0.02% seen   1st half: avg   +0.6% worst dd   1.0% avg PF 1.09 trades   48 coins+ 2/6
+P fee 0.02% seen   2nd half: avg   +0.5% worst dd   1.9% avg PF 1.27 trades  109 coins+ 3/6
+P fee 0.02% unseen 1st half: avg   +0.4% worst dd   0.8% avg PF 1.07 trades   23 coins+ 2/5
+P fee 0.02% unseen 2nd half: avg   -0.8% worst dd   1.4% avg PF 0.44 trades   69 coins+ 2/5
+overlap with running Donchian-20 (seen): {'M': (97, 141), 'P': (81, 230)}
+EURUSD last 2026-12-18
+V compression breakout EURUSD 2012-18 ret   -1.1% dd  3.6% PF 0.87 trades 40
+V compression breakout EURUSD 2019-now ret   -2.1% dd  4.4% PF 0.79 trades 48
+GBPUSD last 2026-12-18
+V compression breakout GBPUSD 2012-18 ret   +6.2% dd  2.0% PF 1.97 trades 44
+V compression breakout GBPUSD 2019-now ret   -1.5% dd  5.3% PF 0.86 trades 42
