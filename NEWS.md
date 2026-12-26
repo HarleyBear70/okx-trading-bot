@@ -1,16 +1,16 @@
-NEWS LEVEL: GREEN - no high-impact event in the next 24 hours and no confirmed exchange or stablecoin trouble (checked 2026-12-25 7:35 PM ET)
+NEWS LEVEL: GREEN - no high-impact event in the next 24 hours and no confirmed new exchange or stablecoin trouble (checked 2026-12-26 7:35 AM ET)
 Careful until: n/a
 
 ## What happened
-- No confirmed hack, outage or withdrawal halt for OKX, Binance.US, Coinbase, Kraken, Bybit or OANDA found in the last 12 hours. No stablecoin depeg found.
-- BTC about $49,900, ETH about $1,589 (OKX/public data). Fear & Greed 15 (extreme fear). No 10% crash found.
-- Year-end wrap: crypto market down sharply from its record high, with record hack losses in 2026 (unconfirmed totals; older events). [Anadolu](https://aa.com.tr/en/features/year-ender-crypto-s-turbulent-2026-brings-25t-wipeout-from-record-high/4166008)
-- Christmas night and weekend: thin liquidity, moves can be jumpy. Forex is closed for the weekend.
+- No new hack, outage or withdrawal halt found for OKX, Binance.US, Coinbase, Kraken, Bybit or OANDA in the last 12 hours. No stablecoin depeg found.
+- BTC about $49,300, ETH about $1,574 (public data). Fear & Greed 15 (extreme fear). No 10% one-day crash found.
+- Background (old, resolved): Binance (global) lost about $6.3B in an Oct 2026 hack; withdrawals were fully restored by late Nov. [Decrypt](https://decrypt.co/384121/binance-fully-lifts-withdrawal-suspension-four-weeks-after)
+- Saturday after Christmas: thin liquidity, moves can be jumpy. Forex is closed for the weekend.
 
 ## Coming up (next 7 days, ET)
-- Mon Dec 28: delayed Fed statistical releases - medium ([Fed calendar](https://www.federalreserve.gov/newsevents/2026-december.htm)).
+- Mon Dec 28: Fed releases delayed from Christmas Day - medium ([Fed calendar](https://www.federalreserve.gov/newsevents/2026-december.htm)).
 - Wed Dec 30: FOMC minutes, 2:00 PM ET (Dec 8-9 meeting) - medium ([Fed](https://www.federalreserve.gov/newsevents/2026-december.htm)).
-- Fri Jan 1: markets closed. No FOMC decision, CPI, NFP, ECB or BoE decision found this week.
+- Thu Jan 1: US and European markets closed. No FOMC decision, CPI, NFP, ECB or BoE decision found this week (unconfirmed for jobs report date).
 
 ## What it means for us
 Green: normal trading, but holiday liquidity is thin, so keep sizes small. Crypto is in extreme fear and daily downtrends.
