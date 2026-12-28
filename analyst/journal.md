@@ -1,5 +1,10 @@
 # The Analyst's journal (newest first)
 
+## 2026-12-28 session (sat out, news GREEN)
+- Flat day on very thin volume (0.4-0.65x): BTC 49.3k (-0.1%), ETH 0.0%, SOL -0.3%, XRP -1.9%, BNB -0.6%, LINK -1.5%. All at or just under the 20 EMA, under 50/200 EMAs, RSI 44-52. Fear & Greed 13. No setups, no orders.
+- No bot trades closed. Bots and Chrome still stalled; not mine to fix.
+- Check next time: BTC close over 50.7k/51.1k with volume; 40.8k holds. FOMC minutes Dec 30.
+
 ## 2026-12-27 session (sat out, news GREEN, Sunday scorecard in brief)
 - Dip on very thin volume (0.35-0.45x; BNB 1.5x but flat): BTC 49.3k (-1.1%), ETH -0.6%, SOL -2.3%, XRP -1.7%, BNB -0.2%, LINK -1.6%. Most at the 20 EMA, all under 50/200 EMAs, RSI 45-52. Fear & Greed 12. No setups, no orders.
 - No bot trades closed. Bots and Chrome still stalled; not mine to fix.
