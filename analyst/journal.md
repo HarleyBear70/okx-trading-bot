@@ -1,5 +1,10 @@
 # The Analyst's journal (newest first)
 
+## 2026-12-31 session (sat out, news GREEN)
+- Bounce on light volume (0.5-1.2x): BTC 50.0k (+4.0%), ETH +3.8%, SOL +1.8%, XRP +0.9%, BNB +1.5%, LINK +3.0%. Most back at or over the 20 EMA, all under 50/200 EMAs, RSI 40-54. Fear & Greed 10. No breakouts, no setups, no orders.
+- No bot trades closed. Bots and Chrome still stalled; not mine to fix.
+- Check next time: BTC close over 51.1k with volume; ETH over 1,626; 40.8k holds.
+
 ## 2026-12-30 session (sat out, news GREEN)
 - Soft drop on light volume (0.5-0.9x): BTC 48.1k (-1.9%), ETH -2.3%, SOL -1.3%, XRP -2.9%, BNB -1.3%, LINK -2.3%. All at or under the 20 EMA and far under 50/200 EMAs, RSI 38-48. No setups, no orders.
 - No bot trades closed. Bots and Chrome still stalled; not mine to fix.
