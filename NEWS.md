@@ -1,19 +1,16 @@
-NEWS LEVEL: GREEN - no new hack, outage, peg break or crash found; holiday thin liquidity, extreme fear (checked 2026-12-31 7:35 AM ET)
+NEWS LEVEL: GREEN - no new OKX/Binance.US trouble or peg break found; holiday hacks elsewhere, extreme fear (checked 2026-12-31 7:35 PM ET)
 Careful until: n/a
 
 ## What happened
-- No new exchange hack, outage or withdrawal halt found at OKX, Binance.US, Coinbase or Kraken in the last 12 hours ("none found", not proof; search coverage is limited).
-- Background (not new): Binance reported a $6.3 billion theft in October 2026; Binance.US said it was unaffected. [Al Jazeera](https://aljazeera.com/news/2026/10/30/binance-says-6-3bn-stolen-in-biggest-crypto-heist-in-history-what-we-know)
-- No USDT/USDC peg break found.
-- Bitcoin about $51,000, up from about $50,000 last night; no 5%+ move in hours seen in the brief. Fear & Greed 19 (extreme fear).
-- Coinbase Dec 25 deposit-bug exploit: company funds taken, customer funds reported safe. [Cointelegraph](https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe)
+- No OKX or Binance.US outage, hack or withdrawal halt found in the last 12 hours (search coverage is limited, so "none found", not proof).
+- Christmas-week hacks hit at least 13 smaller crypto projects (about $8M+ reported) - [Cointelegraph](https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high). Not our exchanges.
+- A Coinbase Christmas Day exploit was reported; the withdrawal size ($80M) is unconfirmed - [BleepingComputer](https://bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals).
+- Fear & Greed is 19 (extreme fear). BTC about 49,400, ETH about 1,600.
+- No stablecoin depeg or 10%+ crash found.
 
 ## Coming up (next 7 days, ET)
-- Thu Dec 31: US jobless claims - medium.
-- Fri Jan 1: New Year's Day, US markets closed, thin liquidity - medium.
-- Early January: US jobs report (NFP), exact date unconfirmed - high once confirmed.
-- No FOMC, CPI, ECB or BoE decision confirmed in the next 7 days (unconfirmed: I could not find a January 2027 calendar).
+- Thu Jan 1: US market holiday, thin liquidity (medium).
+- Week of Jan 5: US ISM reports and the December jobs report (NFP), likely Fri Jan 9 8:30 AM ET (high). Dates unconfirmed - search results were inconsistent; re-check.
 
 ## What it means for us
-Green: normal trading, but holiday liquidity is thin and crypto is in extreme fear.
-Nothing has been frozen. I'll flag the jobs report date once confirmed.
+Normal trading, but holiday liquidity is thin so moves can be sudden. Mood is extreme fear, so the Trend Rider stays out. Watch for a jobs-report YELLOW next week.
