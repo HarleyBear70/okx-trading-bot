@@ -72,3 +72,6 @@ How new trading ideas get tested before any bot trades them. Claude runs it; Jef
 | 2026-12-26 | MACD(12,26,9) zero-line cross above SMA200, crypto long | TradingView/vendor scripts, MQL5 gold study | Weak: PF ok both halves but 2nd half +0.7%, 2/6 seen coins up, 69% overlap Donchian - F54.md |
 | 2026-12-26 | Bounce off rising SMA50 in uptrend, crypto long | Freqtrade/TradingView pullback idea | Fail: PF 0.93-0.95, never-seen 0/5 up 2nd half - F54.md |
 | 2026-12-26 | Volatility-compression breakout (10d range < 0.5x 60d avg) EUR/USD, GBP/USD both ways, closes only | Crabel NR7 / compression write-ups | Fail: EUR PF 0.87/0.79, GBP 1.97 then 0.86 - F54.md |
+| 2027-01-02 | Supertrend(10,3) flip-up long, crypto | TradingView scripts, HackerNoon Supertrend test | Candidate (weak): both halves +, PF 2.5/1.6, never-seen 3/5 up, but 56% overlap with Donchian - F55.md |
+| 2027-01-02 | Connors RSI(2)<10 pullback above SMA200, crypto long | Connors, Substack BTC tests | Fail: 1/6 coins up 2nd half, PF 0.70 - F55.md |
+| 2027-01-02 | 200-day deviation fade (+-3%) EUR/USD, GBP/USD both ways, closes only | generic mean reversion | Fail: EUR PF 0.51/0.70, GBP 0.82 then 1.21 - F55.md |
